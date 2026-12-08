@@ -1,2 +1,4 @@
 # Julia_Project
-Mini projet sur Julia en Machine Learning avec reseaux de neurones
+
+Notre projet consiste à comparer deux packages pour faire du machine learning: Flux et MLJFlux. On se sert du jeu de données MNIST. On entraîne sur 2 architectures un peu différentes. Le but est donc de voir si l’utilisation est très différente plus que réellement la différence entre les performances néanmoins, on voit que malgré nos architecture un petit peu différentes, on obtient des résultats très similaire à savoir une accuracy de 98.96 avec le package MLJFlux et 98.88 pour Flux. Lors de l’utilisation la principale différence concerne la manière dont on met en place le réseau de neurones. En effet, lorsque l’on utilise MLJFlux, on définit l’architecture à travers un builder tant dis que lorsque l’on utilise Flux on construit directement le réseau avec Chain. 
+Ce qui est à retenir c’est que Flux est une interface de plus bas niveau et permet de bien comprendre le fonctionnement interne d’un réseau de neurone convolutif tant dis que MLJFlux est une interface de plus haut niveau et permet surtout de construire des architecture personnalisées avec un builder.
